@@ -1845,6 +1845,24 @@ export const CURRENT_AFFAIRS_ITEMS: CurrentAffairItem[] = [
   },
 
 
+  // --- kolom.in auto-synced items ---
+  {
+    id: "kolom_monthly_2026_12",
+    titleBn: "October 2026 Monthly Current Affairs MCQ in Bengali PDF",
+    category: "জাতীয় ও আন্তর্জাতিক",
+    date: "৩ ডিসেম্বর ২০২৬",
+    monthYear: "ডিসেম্বর ২০২৬",
+    summaryBn: "অক্টোবর 2026 মাসিক কারেন্ট অ্যাফেয়ার্স MCQ PDF Download October 2026 Monthly Current Affairs MCQ in Bengali PDF কলম&nbsp; ✏ সুপ্রিয় বন্ধুরা, আজকের পোস্টে October 2026 Monthly Current Affairs MCQ in Bengali PDF &nbsp;শেয়ার করলাম। এই পিডিএফটিতে ২০২৬ সালের অক্টোবর মাসের গুরুত্বপূর্ণ কারেন্ট অ্যাফেয়ার্স...",
+    bulletPoints: [
+      "ডিসেম্বর ২০২৬ মাসের গুরুত্বপূর্ণ ঘটনাবলি",
+      "উৎস: kolom.in থেকে সংকলিত",
+      "WBCS, PSC, SSC, Railway সহ সব পরীক্ষার জন্য উপযোগী",
+    ],
+    isAiGenerated: false,
+    tags: ["kolom.in","monthly"],
+  },
+
+
 export const MONTH_LIST = [
   "সব সময় (বিগত ১ বছর)",
   "আগস্ট ২০২৬",
